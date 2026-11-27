@@ -803,7 +803,7 @@ Gurobi when available, but the repository is designed to run without it.
 
 If you use this repository in your work, please cite the forthcoming arXiv preprint and the relevant papers associated with the methods implemented in the library. These publications provide further details on the underlying algorithms, formulations, and related work included in the repository. You can find the relevant papers used in this library in the references section below.
 
-> Sanyal, S., Demir, C., Türkay, M. Aydın, E. (2026). *PWLNet: Piecewise-linear neural-network surrogates for optimization*. arXiv preprint, arXiv.XXXXX. Forthcoming.
+> Sanyal, S., Demir, C., Türkay, M. Aydın, E. (2026). *PWLNet: A Framework for Linearized Neural Surrogates in Nonlinear Process Optimization*. arXiv preprint, arXiv:2611.25969. Forthcoming.
 
 
 ## References
